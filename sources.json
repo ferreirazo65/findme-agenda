@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "kind": "exporio",
+    "url": "https://exporcn.com.br/wp-json/exporio/v1/events",
+    "authorized": false
+  },
+  {
+    "kind": "abih",
+    "url": "https://calendariodeeventos.abihrj.com.br/dados.json",
+    "authorized": false
+  },
+  {
+    "kind": "agenda_rio",
+    "url": "https://agenda.rio.br/mcp",
+    "authorized": false,
+    "images_authorized": false,
+    "max_calls": 20,
+    "max_detail_calls": 5
+  }
+]

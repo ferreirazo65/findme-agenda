@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/update.py
+      - run: python3 scripts/update.py --publish
       - run: |
           git config user.name 'Find Me Radar'
           git config user.email 'actions@users.noreply.github.com'
