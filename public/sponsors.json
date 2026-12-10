@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "Carna Rio Oficial",
+    "description": "Cultura, samba e Carnaval do Rio de Janeiro.",
+    "cover": "assets/parceiros/carna-rio-capa.webp",
+    "logo": "assets/parceiros/carna-rio-logo.webp",
+    "active": true,
+    "priority": "normal",
+    "start": "",
+    "end": "",
+    "url": "https://linktr.ee/Carnario.oficial",
+    "instagram": "https://www.instagram.com/carnario.oficial/",
+    "facebook": "",
+    "whatsapp": "",
+    "app": "https://carnavalrio23.web.app/"
+  }
+]
