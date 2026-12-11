@@ -1213,28 +1213,6 @@
       "description": "Programação gratuita anunciada. Consulte a fonte oficial antes de sair."
     },
     {
-      "name": "Feliz Cidade",
-      "category": "Turismo",
-      "date": "2026-12-10",
-      "time": "",
-      "bairro": "Paraty",
-      "address": "Paraty, RJ",
-      "source": "https://www.paraty.rj.gov.br/API/Areas/Admin/Conteudo/Documento/08042026193636374.pdf",
-      "end_date": "2026-12-10",
-      "description": "Evento previsto no calendário informado. Consulte a fonte oficial para confirmar a programação, o horário e o local antes de sair."
-    },
-    {
-      "name": "Noel Runners",
-      "category": "Lazer",
-      "date": "2026-12-10",
-      "time": "",
-      "bairro": "Petrópolis",
-      "address": "Petrópolis, RJ",
-      "source": "https://www.petropolis.rj.gov.br/turispetro/downloads/calendario_eventos.pdf",
-      "end_date": "2026-12-10",
-      "description": "Evento previsto no calendário informado. Consulte a fonte oficial para confirmar a programação, o horário e o local antes de sair."
-    },
-    {
       "name": "Cantata de Natal",
       "category": "Eventos",
       "date": "2026-12-11",
