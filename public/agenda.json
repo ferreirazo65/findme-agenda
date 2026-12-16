@@ -1225,17 +1225,6 @@
       "description": "Inscrição pelo Sympla; exibição às 20h."
     },
     {
-      "name": "Prêmio Movimenta Angra",
-      "category": "Eventos",
-      "date": "2026-12-15",
-      "time": "",
-      "bairro": "Angra dos Reis",
-      "address": "Angra dos Reis, RJ",
-      "source": "https://angra.rj.gov.br/calendariodeeventos",
-      "end_date": "2026-12-15",
-      "description": "Evento previsto no calendário informado. Consulte a fonte oficial para confirmar a programação, o horário e o local antes de sair."
-    },
-    {
       "name": "Fest Truck Natal",
       "category": "Gastronomia",
       "date": "2026-12-18",
