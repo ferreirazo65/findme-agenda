@@ -1213,52 +1213,6 @@
       "description": "Programação gratuita anunciada. Consulte a fonte oficial antes de sair."
     },
     {
-      "name": "Destaques do Ano",
-      "category": "Eventos",
-      "date": "2026-12-19",
-      "time": "",
-      "bairro": "Valença",
-      "address": "Conservatória, Valença, RJ",
-      "source": "https://cultura.valenca.rj.gov.br/conheca-conservatoria/",
-      "end_date": "2026-12-19",
-      "description": "Evento previsto no calendário informado. Consulte a fonte oficial para confirmar a programação, o horário e o local antes de sair."
-    },
-    {
-      "name": "Exposição de ofícios quilombolas — abertura",
-      "category": "Eventos",
-      "bairro": "Catete",
-      "municipio": "Rio de Janeiro",
-      "address": "Museu de Folclore Edison Carneiro, Rua do Catete, 179, Rio de Janeiro, RJ",
-      "date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "time": "14:00",
-      "source": "https://www.gov.br/iphan/pt-br/assuntos/noticias/cnpcp-realiza-programacao-cultural-gratuita-em-dezembro",
-      "description": "Programação gratuita anunciada. Consulte a fonte oficial antes de sair."
-    },
-    {
-      "name": "Flores Astrais — tributo a Secos & Molhados",
-      "category": "Eventos",
-      "bairro": "Copacabana",
-      "municipio": "Rio de Janeiro",
-      "address": "MIS, Avenida Atlântica, 3432, Copacabana, Rio de Janeiro, RJ",
-      "date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "time": "19:00",
-      "source": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/",
-      "description": "Entrada gratuita, sujeita à lotação. Consulte a programação oficial antes de sair."
-    },
-    {
-      "name": "Mega Sábado de Compras – Natal",
-      "category": "Turismo",
-      "date": "2026-12-19",
-      "time": "",
-      "bairro": "Resende",
-      "address": "Resende, RJ",
-      "source": "https://resende.rj.gov.br/conteudo/turismo/calendario/calendario-2026-livreto.pdf",
-      "end_date": "2026-12-19",
-      "description": "Evento previsto no calendário informado. Consulte a fonte oficial para confirmar a programação, o horário e o local antes de sair."
-    },
-    {
       "name": "Grupo CRIA — música para famílias",
       "category": "Eventos",
       "bairro": "Copacabana",
