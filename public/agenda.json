@@ -1213,17 +1213,6 @@
       "description": "Programação gratuita anunciada. Consulte a fonte oficial antes de sair."
     },
     {
-      "name": "Natal",
-      "category": "Eventos",
-      "date": "2026-12-25",
-      "time": "",
-      "bairro": "Paraty",
-      "address": "Paraty, RJ",
-      "source": "https://www.paraty.rj.gov.br/API/Areas/Admin/Conteudo/Documento/08042026193636374.pdf",
-      "end_date": "2026-12-25",
-      "description": "Evento previsto no calendário informado. Consulte a fonte oficial para confirmar a programação, o horário e o local antes de sair."
-    },
-    {
       "name": "O Maior Encontro do Samba — Zeca Pagodinho, Alcione e Jorge Aragão",
       "category": "Sambas",
       "bairro": "Copacabana",
